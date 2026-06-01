@@ -36,7 +36,19 @@
 ComfyUI/custom_nodes/comfy-sz-klein-face-mask
 ```
 
-然后重启 ComfyUI。
+目录里必须包含：
+
+```text
+comfy-sz-klein-face-mask/
+  __init__.py
+  sz_KleinTiledKSampler.py
+```
+
+然后重启 ComfyUI。重启后节点菜单里应该出现：
+
+```text
+SZ KleinTiled KSampler (Face Mask)
+```
 
 ## 使用
 
